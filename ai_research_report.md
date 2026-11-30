@@ -1,13 +1,13 @@
-# AI 简报 (2026-11-29)
+# AI 简报 (2026-11-30)
 
-### Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning
-📄 该论文提出了一种基于迁移学习的低时延频谱自适应方法，通过仅微调少量收发层、冻结其余层，使在AWGN信道上预训练的AI原生自编码器通信系统能快速适应瑞利衰落等新信道条件，从而降低适配所需的时间与能耗。
-🔗 http://arxiv.org/abs/2611.34942v1
+### MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+📄 论文提出MultiVerse——首个面向真实世界任务委托的可信工具使用基准，采用真实服务接口、支持多轮交互、评估指令驱动的行为引导并跨harness比较模型，同时能区分智能体自身失败与基础设施、harness集成、用户模拟器或验证器引入的错误。
+🔗 http://arxiv.org/abs/2611.37957v1
 
-### Attack Policy Selection can Mislead Monitor Evaluators
-📄 论文发现：用于评估AI监控器漏报率的攻击策略，其生成方法和优化程度会显著影响评估结果，导致测得的漏报率在0.5%至23.0%间大幅波动，说明仅用代理攻击策略评估监控器可能产生误导性结论。
-🔗 http://arxiv.org/abs/2611.34934v1
+### Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+📄 提出BeliefAct框架，将任务相关的不确定性表示为带概率权重的自由形式问题信念，并基于新观测进行信念修正，从而在不确定动态环境中实现以信念引导的具身任务规划。
+🔗 http://arxiv.org/abs/2611.37955v1
 
-### Diverse Alternative Reasoning Traces for Hard Math Problems
-📄 DART通过从被拒绝的推理轨迹中分解步骤、按位置加权不确定性排序，并利用参考答案引导生成多样化的替代推理路径，从而在困难数学问题上以相同生成次数比独立蒙特卡洛采样多恢复37%的未解问题。
-🔗 http://arxiv.org/abs/2611.34928v1
+### Local Matters: Calibration Requirements in Online Conformal Forecasting
+📄 该论文提出并形式化了概率预测模型的局部校准要求（LCR），指出现有自适应保形推断（ACI）仅能有限满足该要求（尤其在突发分布偏移下），并强调需要采用局部评估指标来衡量实时风险决策中预测区间在短时操作窗口内的校准表现。
+🔗 http://arxiv.org/abs/2611.37953v1

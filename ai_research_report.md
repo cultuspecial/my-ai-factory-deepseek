@@ -1,13 +1,13 @@
-# AI 简报 (2026-11-30)
+# AI 简报 (2026-12-01)
 
-### MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
-📄 论文提出MultiVerse——首个面向真实世界任务委托的可信工具使用基准，采用真实服务接口、支持多轮交互、评估指令驱动的行为引导并跨harness比较模型，同时能区分智能体自身失败与基础设施、harness集成、用户模拟器或验证器引入的错误。
-🔗 http://arxiv.org/abs/2611.37957v1
+### SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+📄 SelfGuard 提出将多模态越狱检测转化为自监督偏差建模，仅用良性数据学习可泛化的偏差信号，并通过受控伪有害变换来检测结构化违规。
+🔗 http://arxiv.org/abs/2611.41910v1
 
-### Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
-📄 提出BeliefAct框架，将任务相关的不确定性表示为带概率权重的自由形式问题信念，并基于新观测进行信念修正，从而在不确定动态环境中实现以信念引导的具身任务规划。
-🔗 http://arxiv.org/abs/2611.37955v1
+### RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
+📄 提出一种三阶段框架，通过真实世界经验同时改进仿真器与控制器，并借助离线人类引导和粗物理分析进行定向修正与物理试验优化，使仿真训练的策略在十项转笔任务中从零成功率提升到真实机器人上的可靠执行。
+🔗 http://arxiv.org/abs/2611.41908v1
 
-### Local Matters: Calibration Requirements in Online Conformal Forecasting
-📄 该论文提出并形式化了概率预测模型的局部校准要求（LCR），指出现有自适应保形推断（ACI）仅能有限满足该要求（尤其在突发分布偏移下），并强调需要采用局部评估指标来衡量实时风险决策中预测区间在短时操作窗口内的校准表现。
-🔗 http://arxiv.org/abs/2611.37953v1
+### When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+📄 论文在算子范数光滑、核范数稳定性和矩阵结构噪声假设下，首次从复杂度理论证明Muon类矩阵符号优化器严格优于SGD，揭示了其优势产生的条件与原因。
+🔗 http://arxiv.org/abs/2611.41906v1

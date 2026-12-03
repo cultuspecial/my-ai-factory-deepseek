@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-01)
+# AI 简报 (2026-12-03)
 
-### SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
-📄 SelfGuard 提出将多模态越狱检测转化为自监督偏差建模，仅用良性数据学习可泛化的偏差信号，并通过受控伪有害变换来检测结构化违规。
-🔗 http://arxiv.org/abs/2611.41910v1
+### Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
+📄 论文提出 InSite-Bench 基准（802 个任务、145 个真实网站），揭示搜索智能体即使找到正确资源，也常因证据选择与观察覆盖不足而无法获取回答问题所需的关键视图或时刻，从而将证据获取能力从端到端评估中单独剥离出来加以诊断。
+🔗 http://arxiv.org/abs/2612.02456v1
 
-### RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
-📄 提出一种三阶段框架，通过真实世界经验同时改进仿真器与控制器，并借助离线人类引导和粗物理分析进行定向修正与物理试验优化，使仿真训练的策略在十项转笔任务中从零成功率提升到真实机器人上的可靠执行。
-🔗 http://arxiv.org/abs/2611.41908v1
+### WASD: Writing Agents Steer Dreams
+📄 WASD通过让通用智能体选择性改写世界动作模型（WAM）所预测的未来想象，提供了一种轻量、跨模型的接口来引导机器人基础模型，从而显著提升分布外状态下的恢复成功率（如LIBERO-Recover上OpenWAM从52.2%提升至67.0%）。
+🔗 http://arxiv.org/abs/2612.02446v1
 
-### When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
-📄 论文在算子范数光滑、核范数稳定性和矩阵结构噪声假设下，首次从复杂度理论证明Muon类矩阵符号优化器严格优于SGD，揭示了其优势产生的条件与原因。
-🔗 http://arxiv.org/abs/2611.41906v1
+### SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+📄 SpatialPaw提出一种免训练框架，将3D空间计算从视觉语言模型外包给外部模块，用紧凑文本图的单次直接回答替代多轮代码生成，从而实现轻量VLM上快速、低延迟的空间推理。
+🔗 http://arxiv.org/abs/2612.02447v1

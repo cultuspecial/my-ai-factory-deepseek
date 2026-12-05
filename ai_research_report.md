@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-04)
+# AI 简报 (2026-12-05)
 
-### The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve
-📄 论文通过在同一环境下系统控制模型、搜索方法与计算预算三大变量，揭示了对LLM驱动程序搜索而言，预算的分配方式比单一因素的选择更为关键。
-🔗 http://arxiv.org/abs/2612.04951v1
+### Agentic Geometric Perception
+📄 论文提出Agentic Geometric Perception，让AI智能体在测试时通过动态组合工具、检查中间结果并调整策略来搜索推理过程本身，从而突破传统几何感知方法固定推理流程的限制，更灵活地处理野外图像视频中的3D结构与运动恢复问题。
+🔗 http://arxiv.org/abs/2612.06322v1
 
-### Predict the Product, Not the Observation: Product-Level World Models for Coding Agents
-📄 论文提出编码智能体的世界模型不应预测下一步观测，而应预测产品级状态（代码是否通过官方测试及程序实际行为），并提出PreVision训练方法将经过验证的产品级预测写入智能体推理过程以指导动作选择。
-🔗 http://arxiv.org/abs/2612.04946v1
+### LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+📄 LiteCa 提出一种无需训练、即插即用的高效特征缓存框架，利用 AdaLN 调制参数的低秩结构构建更紧凑的缓存表示以降低内存开销，并引入测试时校正提升生成质量，从而在有限内存预算下加速扩散 Transformer。
+🔗 http://arxiv.org/abs/2612.06318v1
 
-### GeoProblem Factory: A Visual Interaction System for Solvable and Controllable Geometric Problem Generation by Leveraging Symbolic Deduction Engine
-📄 提出GeoProblem Factory可视化交互系统，基于符号推理引擎高效生成可解且可控的高质量几何题，以服务智能教育。
-🔗 http://arxiv.org/abs/2612.04943v1
+### Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+📄 提出WDDQ——一套计算高效的Minecraft世界模型训练方案（含高压缩潜空间自编码器、高保真因果扩散解码器及掩码预测器与扩散模型结合的架构），可在50 GPU小时内从零训练出富有表现力的视频扩散世界模型。
+🔗 http://arxiv.org/abs/2612.06312v1

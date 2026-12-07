@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-06)
+# AI 简报 (2026-12-07)
 
-### Agentic Geometric Perception
-📄 论文提出“智能体几何感知”框架，让AI智能体在测试时动态搜索和组合推理过程，而非遵循预设流程，从而更灵活地从图像和视频中恢复3D结构与运动。
-🔗 http://arxiv.org/abs/2612.06322v1
+### AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+📄 提出AOPSI方法，通过构建无专家标注的复合任务数据集并让策略在训练中暴露于多样状态偏移与失败模式，实现世界动作模型在无标注数据上的在线自改进，从而缓解动作暴露偏差。
+🔗 http://arxiv.org/abs/2612.07980v1
 
-### LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
-📄 LiteCa提出一种免训练、即插即用的内存高效特征缓存框架，利用AdaLN调制参数的低秩结构构建紧凑缓存表示以适应不同内存预算，并引入测试时校正提升生成质量。
-🔗 http://arxiv.org/abs/2612.06318v1
+### PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
+📄 PANAME 是一个开源 Python 库，通过模块化模型封装和标准化审计流程，统一支持本地或 API 访问的 AI 模型隐私评估（如成员推理和数据重构攻击），旨在促进可复用实现与可复现评估。
+🔗 http://arxiv.org/abs/2612.07943v1
 
-### Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
-📄 提出一种计算高效的训练方案WDDQ，通过高度压缩的潜在自编码器、高保真因果扩散解码器以及结合掩码预测器与扩散模型的架构，在不到50个GPU小时内从零训练出可模拟Minecraft动态环境的 expressive 视频扩散世界模型。
-🔗 http://arxiv.org/abs/2612.06312v1
+### Denoising Predictive Coding: End-to-End Generative World Models
+📄 提出去噪预测编码（DPC），将视频生成模型转化为联合嵌入预测架构（JEPA），以去噪损失本身作为预测编码来端到端学习高层表征，从而构建随机世界模型。
+🔗 http://arxiv.org/abs/2612.07941v1

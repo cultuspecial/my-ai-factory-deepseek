@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-07)
+# AI 简报 (2026-12-08)
 
-### AOPSI: Assisted On-Policy Self-Improvement for World Action Models
-📄 提出AOPSI方法，通过构建无专家标注的复合任务数据集并让策略在训练中暴露于多样状态偏移与失败模式，实现世界动作模型在无标注数据上的在线自改进，从而缓解动作暴露偏差。
-🔗 http://arxiv.org/abs/2612.07980v1
+### EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
+📄 EVATalk基于经验变分自编码器，从音频条件先验中自回归采样连续运动潜变量，并通过潜变量分组温度采样（latent-informed sampling）在保持唇部准确性的同时提升生成多样性，实现了准确且多样的语音驱动3D面部动画合成。
+🔗 http://arxiv.org/abs/2612.11716v1
 
-### PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
-📄 PANAME 是一个开源 Python 库，通过模块化模型封装和标准化审计流程，统一支持本地或 API 访问的 AI 模型隐私评估（如成员推理和数据重构攻击），旨在促进可复用实现与可复现评估。
-🔗 http://arxiv.org/abs/2612.07943v1
+### PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+📄 PointSplatV2提出一种基于查询的前馈式4D高斯重建方法，将多视角与时间观测直接融合为共享的连续紧凑4D表示，在避免逐场景优化的同时解决了现有前馈方法因离散预测导致的时间闪烁和高斯基元冗余问题，实现了实时且时空一致的动态重建。
+🔗 http://arxiv.org/abs/2612.11717v1
 
-### Denoising Predictive Coding: End-to-End Generative World Models
-📄 提出去噪预测编码（DPC），将视频生成模型转化为联合嵌入预测架构（JEPA），以去噪损失本身作为预测编码来端到端学习高层表征，从而构建随机世界模型。
-🔗 http://arxiv.org/abs/2612.07941v1
+### Action Decision Models for Computer Use
+📄 论文提出动作决策模型（ADMs），通过教师模型的前瞻比较学习可复用的动作偏好，使学生模型仅凭当前观察和历史即可判断动作优劣，从而在多个网页基准上显著提升任务成功率，并能同时用于测试时扩展和动作器改进。
+🔗 http://arxiv.org/abs/2612.11711v1

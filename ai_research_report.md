@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-08)
+# AI 简报 (2026-12-09)
 
-### EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
-📄 EVATalk基于经验变分自编码器，从音频条件先验中自回归采样连续运动潜变量，并通过潜变量分组温度采样（latent-informed sampling）在保持唇部准确性的同时提升生成多样性，实现了准确且多样的语音驱动3D面部动画合成。
-🔗 http://arxiv.org/abs/2612.11716v1
+### AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+📄 AmphionLive 提出了一个开源全双工语音交互智能体，通过“常开语音前端 + 异步 LLM 后端”的交互模型架构实现可中断、可引导的对话与工具调用，并开源了首个支持异步委派交互模型的多语种双声道对话语料 EmiliaDuplex（5.58 万生成小时）及 1.7B/4B/9B 三个基于 LoRA 适配的模型。
+🔗 http://arxiv.org/abs/2612.13684v1
 
-### PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
-📄 PointSplatV2提出一种基于查询的前馈式4D高斯重建方法，将多视角与时间观测直接融合为共享的连续紧凑4D表示，在避免逐场景优化的同时解决了现有前馈方法因离散预测导致的时间闪烁和高斯基元冗余问题，实现了实时且时空一致的动态重建。
-🔗 http://arxiv.org/abs/2612.11717v1
+### Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+📄 提出 Program2Video，用紧凑的领域特定语言（DSL）编写可视化程序作为统一控制词汇，将身份、位置、运动、时序、叠放顺序和镜头运动等多因素编码于统一控制空间，便于用户和LLM智能体编写修改，并由编译器计算运动以生成可控视频。
+🔗 http://arxiv.org/abs/2612.13678v1
 
-### Action Decision Models for Computer Use
-📄 论文提出动作决策模型（ADMs），通过教师模型的前瞻比较学习可复用的动作偏好，使学生模型仅凭当前观察和历史即可判断动作优劣，从而在多个网页基准上显著提升任务成功率，并能同时用于测试时扩展和动作器改进。
-🔗 http://arxiv.org/abs/2612.11711v1
+### OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+📄 OSCP提出一种有序状态变化预测的辅助方法，通过从成功轨迹中提取并按时序排列任务相关状态变化作为辅助预测目标，使基础模型智能体在有限环境交互中获得更有效的监督信号，提升强化学习效率。
+🔗 http://arxiv.org/abs/2612.13675v1

@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-09)
+# AI 简报 (2026-12-10)
 
-### AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
-📄 AmphionLive 提出了一个开源全双工语音交互智能体，通过“常开语音前端 + 异步 LLM 后端”的交互模型架构实现可中断、可引导的对话与工具调用，并开源了首个支持异步委派交互模型的多语种双声道对话语料 EmiliaDuplex（5.58 万生成小时）及 1.7B/4B/9B 三个基于 LoRA 适配的模型。
-🔗 http://arxiv.org/abs/2612.13684v1
+### Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+📄 提出用自然语言引导强教师模型生成一个“更差版本”作为负教师，与自身对比进行蒸馏，从而无需任务特定的强化学习训练，即可简单可解释地控制对比奖励并提升数学推理表现。
+🔗 http://arxiv.org/abs/2612.15491v1
 
-### Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
-📄 提出 Program2Video，用紧凑的领域特定语言（DSL）编写可视化程序作为统一控制词汇，将身份、位置、运动、时序、叠放顺序和镜头运动等多因素编码于统一控制空间，便于用户和LLM智能体编写修改，并由编译器计算运动以生成可控视频。
-🔗 http://arxiv.org/abs/2612.13678v1
+### On the science of autonomous research and discovery I
+📄 论文提出了一个评估多智能体自主研究系统（MARS）的框架，将系统性能拆解为持续学习、想法多样性和多智能体加速三个可测量指标，并通过理论模型与真实优化实验揭示持续学习等关键规律。
+🔗 http://arxiv.org/abs/2612.15488v1
 
-### OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
-📄 OSCP提出一种有序状态变化预测的辅助方法，通过从成功轨迹中提取并按时序排列任务相关状态变化作为辅助预测目标，使基础模型智能体在有限环境交互中获得更有效的监督信号，提升强化学习效率。
-🔗 http://arxiv.org/abs/2612.13675v1
+### AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+📄 AHa-3D通过将3D视觉技术引入智能体反馈-精炼循环，解决了智能体在Real2Sim重建中难以定位误差和数值预测低效的问题。
+🔗 http://arxiv.org/abs/2612.15487v1

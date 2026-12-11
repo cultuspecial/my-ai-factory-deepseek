@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-10)
+# AI 简报 (2026-12-11)
 
-### Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
-📄 提出用自然语言引导强教师模型生成一个“更差版本”作为负教师，与自身对比进行蒸馏，从而无需任务特定的强化学习训练，即可简单可解释地控制对比奖励并提升数学推理表现。
-🔗 http://arxiv.org/abs/2612.15491v1
+### MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+📄 MI-MMSearch提出了一个包含339个问题、覆盖单图/双图/三图场景的多图像视觉中心基准，用于评估多模态智能体搜索中跨图像证据聚合、视觉消歧和分布式视觉上下文推理等现有基准忽视的深层多模态推理能力。
+🔗 http://arxiv.org/abs/2612.17347v1
 
-### On the science of autonomous research and discovery I
-📄 论文提出了一个评估多智能体自主研究系统（MARS）的框架，将系统性能拆解为持续学习、想法多样性和多智能体加速三个可测量指标，并通过理论模型与真实优化实验揭示持续学习等关键规律。
-🔗 http://arxiv.org/abs/2612.15488v1
+### Agentic Video Motion Editing with Point Tracks
+📄 提出一个代理式框架：先由编码代理用视觉工具将源视频运动表示为点轨迹并编写代码按提示生成目标轨迹，再用轨迹条件化的视频到视频模型生成编辑后视频，从而实现文本驱动的视频运动编辑。
+🔗 http://arxiv.org/abs/2612.17336v1
 
-### AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
-📄 AHa-3D通过将3D视觉技术引入智能体反馈-精炼循环，解决了智能体在Real2Sim重建中难以定位误差和数值预测低效的问题。
-🔗 http://arxiv.org/abs/2612.15487v1
+### Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+📄 论文提出Mini-Frontier-Lab基准，通过29个长周期开放式研究任务和“环境链”评估设置，模拟前沿模型的完整研发循环，以衡量AI智能体能否自动化AI研究并从零训练语言模型。
+🔗 http://arxiv.org/abs/2612.17333v1

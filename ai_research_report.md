@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-14)
+# AI 简报 (2026-12-15)
 
-### SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
-📄 论文提出SCHetch基准，用于评估视觉语言模型从图像重建可验证PCB原理图的能力，涵盖2171个真实硬件设计样本，要求模型识别电路符号、网络标签和连线关系并生成可用的KiCad原理图代码。
-🔗 http://arxiv.org/abs/2612.19037v1
+### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+📄 AtomHarness通过将机器人任务拆解为具有可验证效果的原子动作，发现执行原子动作更需要精确控制而非LLM推理，并据此按原子类型调度分析原语与VLA模型，从而在不牺牲鲁棒性的前提下减少LLM调用、提升效率。
+🔗 http://arxiv.org/abs/2612.22959v1
 
-### PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
-📄 PLAMI提出了一种智能体框架，通过规划、监控和干预冻结的VLA策略，结合结构化执行报告与视觉摘要来评估进度和诊断失败，并在执行失败时选择重试或直接控制进行针对性纠正，从而高效实现长时程机器人操作。
-🔗 http://arxiv.org/abs/2612.19034v1
+### Silent Completion: What Language Models Do with Unstated Physical Premises
+📄 该论文揭示了语言模型在解物理题时会默认补全未明说的物理前提（即“静默补全”），且能识别矛盾却难以察觉缺失前提，而通过要求模型比较两种显式解读可恢复其对前提缺口的警觉。
+🔗 http://arxiv.org/abs/2612.22952v1
 
-### Beyond Compliance: Norm Internalisation in Multi-Agent Systems
-📄 论文比较多种制裁机制下多智能体系统能否真正内化规范，发现制裁停止后合规均无法维持，并提出自制裁评论家机制以弥合内化差距。
-🔗 http://arxiv.org/abs/2612.19031v1
+### Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+📄 该论文提出一种“即时生成世界”的智能体世界模型，通过让编码智能体仅指定对象级空间意图、由视频模型实时补全细节，从而在用户探索过程中动态生长出可交互且持续演化的虚拟世界。
+🔗 http://arxiv.org/abs/2612.22951v1

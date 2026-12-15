@@ -27,7 +27,7 @@ class CrawlerTests(unittest.TestCase):
     @patch("crawler.requests.get")
     def test_http_failure_returns_legacy_fallback(self, get):
         response = Mock()
-        response.raise_for_status.side_effect = requests.HTTPError("bad status")
+        response.raise_for_status.side_effect = crawler.requests.HTTPError("bad status")
         get.return_value = response
         self.assertEqual(crawler.crawl_arxiv()[0]["title"], "API Error Fallback")
 

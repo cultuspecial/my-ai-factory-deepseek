@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-15)
+# AI 简报 (2026-12-16)
 
-### AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
-📄 AtomHarness通过将机器人任务拆解为具有可验证效果的原子动作，发现执行原子动作更需要精确控制而非LLM推理，并据此按原子类型调度分析原语与VLA模型，从而在不牺牲鲁棒性的前提下减少LLM调用、提升效率。
-🔗 http://arxiv.org/abs/2612.22959v1
+### ReSight: Agentic Tracking for Referring Video Object Segmentation
+📄 提出一种免训练的多模态大模型智能体框架，通过视觉检查、点级掩码编辑、轨迹传播和可编辑文字记忆等工具实现指代视频目标分割中的持续跟踪与纠错。
+🔗 http://arxiv.org/abs/2612.25148v1
 
-### Silent Completion: What Language Models Do with Unstated Physical Premises
-📄 该论文揭示了语言模型在解物理题时会默认补全未明说的物理前提（即“静默补全”），且能识别矛盾却难以察觉缺失前提，而通过要求模型比较两种显式解读可恢复其对前提缺口的警觉。
-🔗 http://arxiv.org/abs/2612.22952v1
+### PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
+📄 PokeBot通过结合人手戳动时的力测量与单手机LiDAR深度捕获，利用视觉基础模型恢复物体几何与运动，将廉价的人类戳动交互转化为富含摩擦、质量分布等物理属性的仿真器资产，实现从手机到物理可用数字孪生的real2sim2real操作。
+🔗 http://arxiv.org/abs/2612.25144v1
 
-### Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
-📄 该论文提出一种“即时生成世界”的智能体世界模型，通过让编码智能体仅指定对象级空间意图、由视频模型实时补全细节，从而在用户探索过程中动态生长出可交互且持续演化的虚拟世界。
-🔗 http://arxiv.org/abs/2612.22951v1
+### The Case for Machine Cognition
+📄 论文主张应将“机器认知”——即研究学习型机器行为背后是否存在认知过程——确立为认知科学的一个分支，与人类及非人类动物认知研究相辅相成。
+🔗 http://arxiv.org/abs/2612.25135v1

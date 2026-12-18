@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-17)
+# AI 简报 (2026-12-18)
 
-### Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
-📄 论文提出通过对噪声潜变量进行语义对齐（设计噪声语义学习并克服四重障碍），突破VAE在重建质量与扩散友好性之间的权衡边界，从而提升多模态合成性能。
-🔗 http://arxiv.org/abs/2612.27231v1
+### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+📄 提出免训练的自适应重锚控制器DARC，利用每次真实评估同时作为预测锚点与误差反馈，在跳过步骤时校准预测并在累积偏差过大时重锚，从而在边缘设备上加速视频世界模型且不增加额外神经评估。
+🔗 http://arxiv.org/abs/2612.29444v1
 
-### Sampling a Language Model by Perturbing Its Weights
-📄 该论文提出“权重空间采样”，即通过扰动语言模型权重而非固定权重采样token，并证明其生成效果与标准token空间采样相当。
-🔗 http://arxiv.org/abs/2612.27227v1
+### Joint Discrete Diffusion
+📄 JoDD在冻结的离散扩散骨干网络上加入低秩线性链CRF头，通过精确全词表归一化与揭示全部缺失token的训练目标来建模缺失token的联合分布，从而在低步数下实现高质量的并行生成。
+🔗 http://arxiv.org/abs/2612.29437v1
 
-### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
-📄 论文提出MOSAIC基准，用于研究机器人“延迟绑定操作”问题——机器人在收到任务指令前先积累经验，届时只有部分历史与任务相关，而现有方法要么处理全部历史造成干扰与高开销，要么提前压缩历史造成细节丢失。
-🔗 http://arxiv.org/abs/2612.27226v1
+### FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+📄 FrontierCutBench 提出了一个覆盖225个真实任务、9个类别的端到端基准，用于评估AI智能体完成从多模态素材理解、剪辑规划、工具调用到成片渲染的全流程视频制作能力。
+🔗 http://arxiv.org/abs/2612.29424v1

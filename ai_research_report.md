@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-20)
+# AI 简报 (2026-12-21)
 
-### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
-📄 DARC是一种免训练方法，通过将每次新鲜评估同时用作预测锚点和预测误差反馈，并依据累积曝光度自适应重新锚定，在不增加额外神经评估的情况下加速边缘端视频世界模型的采样。
-🔗 http://arxiv.org/abs/2612.29444v1
+### AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+📄 AuroRUA通过设计互补工具集与反思引导的自训练方法（ReF²T），利用智能体自身的错误恢复轨迹进行微调，实现了开源机器人操作智能体的有效训练。
+🔗 http://arxiv.org/abs/2612.31345v1
 
-### Joint Discrete Diffusion
-📄 JoDD通过在冻结的扩散骨干网络上添加小型线性链CRF头来建模缺失token的联合分布，并结合低秩上下文参数化与一次性揭示全部缺失token的训练目标，实现了在低步数下仍保持高质量的并行文本生成。
-🔗 http://arxiv.org/abs/2612.29437v1
+### SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+📄 SOLO通过将离线轨迹转化为自监督任务（替换动作或观测为合理替代项并奖励策略识别），实现了无需构建或模拟环境即可从记录交互中进行同策略强化学习，性能优于行为克隆和世界建模基线，并为在线RL提供有效初始化。
+🔗 http://arxiv.org/abs/2612.31328v1
 
-### FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
-📄 FrontierCutBench提出了一个包含225个真实任务、覆盖9大类别、分三层确定性评估的端到端基准，用于全面评测AI智能体从理解原始多模态素材到规划剪辑、调用工具并渲染成片的完整视频制作能力。
-🔗 http://arxiv.org/abs/2612.29424v1
+### DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints
+📄 提出DispatchEvolve，通过轨迹驱动的局部策略进化与帕累托引导的全局引擎集成，在多重业务约束下实现网约车调度引擎的自主策略演化。
+🔗 http://arxiv.org/abs/2612.31313v1

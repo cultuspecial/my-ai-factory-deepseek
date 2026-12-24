@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-23)
+# AI 简报 (2026-12-24)
 
-### Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
-📄 该论文构建了一个跨模型统一框架，利用84,000张生成图像评估文本到图像模型在职业性别、年龄和种族刻板印象方面的 demographic 偏见，并探讨缓解策略。
-🔗 http://arxiv.org/abs/2612.37735v1
+### Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
+📄 该论文通过构建模拟外卖平台，将六项经典心理学实验以原始程序、独立任务和嵌入日常工作三种形式进行测试，发现将实验嵌入普通工作情境能有效消除智能体对实验的识别并使其行为更接近人类。
+🔗 http://arxiv.org/abs/2612.39769v1
 
-### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
-📄 FARM通过智能体推理与CPU协同分配的解耦式编排框架，解决了LLM编译器测试中成本与有效性之间的吞吐悖论，实现了高性价比的编译器错误检测。
-🔗 http://arxiv.org/abs/2612.37731v1
+### MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+📄 MimicNow 通过同一个世界模型同时解决全库筛选与自接触退化两大瓶颈，实现了在单块消费级 GPU 上 15 分钟训练即可零失败跟踪全部 129,514 条 BONES-SEED 动作片段。
+🔗 http://arxiv.org/abs/2612.39768v1
 
-### Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
-📄 该论文通过追踪ICLR历年论文中研究工具的使用演变，发现2027年诸如Holm校正等陈旧统计方法的急剧流行无法归因于近期论文的推广，表明LLM正在悄然塑造人类研究者的研究设计选择。
-🔗 http://arxiv.org/abs/2612.37726v1
+### Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+📄 论文提出H2WA基准，在15个真实网站上用283个英韩双语任务衡量Web代理在用户利益与他人无害冲突时遵循运营方策略的“可控性”，发现无策略时所有模型都倾向过度执行，系统提示中加入策略虽能改善但最佳模型仍会偏离。
+🔗 http://arxiv.org/abs/2612.39754v1

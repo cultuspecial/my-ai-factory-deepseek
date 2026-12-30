@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-29)
+# AI 简报 (2026-12-30)
 
-### Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments
-📄 该论文提出一种架构，将受监管的确定性工具调用与概率性模型输出分离，通过代码校验计划、哈希锁定工具及污点标记机制，确保LLM仅提出计划而不执行受监管的确定性工作。
-🔗 http://arxiv.org/abs/2612.45209v1
+### Bridging Perceptual and Analytic Dynamics via Function Alignment
+📄 该论文提出通过函数对齐在共享信息的同时保留感知观测与解析状态各自最适合的预测函数结构，从而桥接感知动力学与解析动力学。
+🔗 http://arxiv.org/abs/2612.47187v1
 
-### Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training
-📄 论文提出从标注训练数据中直接估计低阶预测器（基于局部图像块主成分的Hermite多项式响应并经空间池化与岭回归拟合），将其作为冻结的归纳偏置注入神经网络logits，使网络只需学习加性修正，从而在多个图像数据集上系统验证了该方法的有效性。
-🔗 http://arxiv.org/abs/2612.45204v1
+### Selection Regret: Validating Automatic Evaluators for Robot Policies
+📄 该论文提出"选择遗憾"（selection regret）这一决策级审计指标，通过报告自动评估器所选策略与最优策略的差距及其不确定性，揭示仅靠秩相关验证评估器可能掩盖错误选择及其实际代价。
+🔗 http://arxiv.org/abs/2612.47170v1
 
-### Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM
-📄 论文提出了一套面向资源受限小型安全团队的开源智能体SOC系统，可在Elastic基础版上自动完成告警分诊与调查并生成可溯源案件。
-🔗 http://arxiv.org/abs/2612.45199v1
+### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+📄 WoRV-0 是一个仅 9B 参数的紧凑视觉语言模型，通过在仿真中利用记录专家观察、记忆与决策的数据引擎进行监督训练，使其具备记忆、推理和通过自适应关键位姿文本接口控制机器人的能力。
+🔗 http://arxiv.org/abs/2612.47164v1

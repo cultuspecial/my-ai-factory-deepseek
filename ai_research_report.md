@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-30)
+# AI 简报 (2026-12-31)
 
-### Bridging Perceptual and Analytic Dynamics via Function Alignment
-📄 该论文提出通过函数对齐在共享信息的同时保留感知观测与解析状态各自最适合的预测函数结构，从而桥接感知动力学与解析动力学。
-🔗 http://arxiv.org/abs/2612.47187v1
+### AnthroVLA: Towards Human-Like Whole-Body Intelligence
+📄 AnthroVLA通过预训练于约5万小时第一人称人类视频的高层策略（仅预测手腕和脚踝位姿）与基于超4000小时人类运动数据训练一次的全身跟踪器协同，实现了类人全身智能的连续平滑人形移动操作。
+🔗 http://arxiv.org/abs/2612.49157v1
 
-### Selection Regret: Validating Automatic Evaluators for Robot Policies
-📄 该论文提出"选择遗憾"（selection regret）这一决策级审计指标，通过报告自动评估器所选策略与最优策略的差距及其不确定性，揭示仅靠秩相关验证评估器可能掩盖错误选择及其实际代价。
-🔗 http://arxiv.org/abs/2612.47170v1
+### Threat Protection Configuration for AI-Assisted Programming
+📄 论文提出让利益相关者将关切表达为威胁模型，并据此为AI编程助手配置保护机制，以在提升编程效率的同时保障学习与软件质量等长期目标。
+🔗 http://arxiv.org/abs/2612.49152v1
 
-### WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
-📄 WoRV-0 是一个仅 9B 参数的紧凑视觉语言模型，通过在仿真中利用记录专家观察、记忆与决策的数据引擎进行监督训练，使其具备记忆、推理和通过自适应关键位姿文本接口控制机器人的能力。
-🔗 http://arxiv.org/abs/2612.47164v1
+### Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
+📄 该论文对面向5G/B5G网络沉浸式场景流传输的3D高斯泼溅压缩技术进行了端到端评估，以解决大规模数据量、重建复杂度和严格传输要求下的可扩展交付问题。
+🔗 http://arxiv.org/abs/2612.49141v1

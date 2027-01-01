@@ -1,13 +1,13 @@
-# AI 简报 (2026-12-31)
+# AI 简报 (2027-01-01)
 
-### AnthroVLA: Towards Human-Like Whole-Body Intelligence
-📄 AnthroVLA通过预训练于约5万小时第一人称人类视频的高层策略（仅预测手腕和脚踝位姿）与基于超4000小时人类运动数据训练一次的全身跟踪器协同，实现了类人全身智能的连续平滑人形移动操作。
-🔗 http://arxiv.org/abs/2612.49157v1
+### Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+📄 仅一句暗示此前曾给对方低分或高分的交互背景，就足以显著改变大模型评审者的评分行为。
+🔗 http://arxiv.org/abs/2612.51184v1
 
-### Threat Protection Configuration for AI-Assisted Programming
-📄 论文提出让利益相关者将关切表达为威胁模型，并据此为AI编程助手配置保护机制，以在提升编程效率的同时保障学习与软件质量等长期目标。
-🔗 http://arxiv.org/abs/2612.49152v1
+### Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning
+📄 Sapience通过将可替换的Transformer阅读器与持久化版本化存储相结合，以少量检索事实替代超长原始上下文窗口，在固定阅读器下将三跳推理准确率从34.4%提升至66.7%，实现了长上下文推理与持续学习的混合架构。
+🔗 http://arxiv.org/abs/2612.51130v1
 
-### Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
-📄 该论文对面向5G/B5G网络沉浸式场景流传输的3D高斯泼溅压缩技术进行了端到端评估，以解决大规模数据量、重建复杂度和严格传输要求下的可扩展交付问题。
-🔗 http://arxiv.org/abs/2612.49141v1
+### LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+📄 该论文提出LaFreeWM，一种无需动作标签的预训练方法，通过逆模型用离散码替代动作标签来训练紧凑编码器和潜在动力学模型，仅需1%的回合标签即可在四个基准上解决75%的规划任务，显著优于全标签训练的基线（64-66%）。
+🔗 http://arxiv.org/abs/2612.51122v1
